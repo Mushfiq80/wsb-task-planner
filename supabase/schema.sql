@@ -1,4 +1,4 @@
--- Schema already applied to Supabase (migration wsb_task_report_init). Kept here for reference.
+-- Schema already applied to Supabase (Supabase project wsb-task-planner, migration wsb_task_report_init). Kept here for reference.
 create table public.wsb_developers (
   id bigint generated always as identity primary key,
   name text not null unique,

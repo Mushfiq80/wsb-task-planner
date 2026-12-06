@@ -3,8 +3,8 @@ import { createClient } from "@supabase/supabase-js";
 // Publishable (public) values: safe to ship in a frontend app.
 // Override them with NEXT_PUBLIC_SUPABASE_URL / NEXT_PUBLIC_SUPABASE_KEY in Vercel/Netlify if needed.
 const url =
-  process.env.NEXT_PUBLIC_SUPABASE_URL || "https://vblqmkxvmbkghmzlaxog.supabase.co";
-const key = process.env.NEXT_PUBLIC_SUPABASE_KEY || "sb_publishable_WIpTNCjj0QarwiS_i7fqDw_3DSzBOZJ";
+  process.env.NEXT_PUBLIC_SUPABASE_URL || "https://udchbrqglqypppiatjhd.supabase.co";
+const key = process.env.NEXT_PUBLIC_SUPABASE_KEY || "sb_publishable_kZPhFQEOk12wO6RLsG0KKg_zolfOrrH";
 
 export const supabase = createClient(url, key, {
   auth: { persistSession: false },

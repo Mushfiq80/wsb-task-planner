@@ -23,7 +23,7 @@ npm run dev
 
 Supabase URL and publishable key are in `lib/supabase.ts`; you can override them with the env vars `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_KEY`.
 
-## Database (Supabase project "Beacon Ops")
+## Database (Supabase project "wsb-task-planner")
 - `wsb_developers` (id, name, active)
 - `wsb_task_reports` (developer_name, report_date, status, tasks, reason, late_work, late_work_note), unique on developer + date
 
